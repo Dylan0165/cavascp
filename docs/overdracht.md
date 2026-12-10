@@ -134,7 +134,8 @@ Canvas ligt op het nieuwe domein `fontysict.instructure.com`; het oude
 
 ## Afspraken en voorkeuren
 
-- Alles in het Nederlands, geen em-streepjes (— of –) in de teksten.
+- Alles in het Nederlands, en geen lange streepjes in de teksten (het
+  koppelteken voor samenstellingen mag wel).
 - Documentatie houdt hij kort: 1000 tot 1500 woorden, bij de kern, bronnen
   kloppend.
 - Bij elke keuze: wat, waarom, en **wat je ervoor opgaf**. Dat laatste miste en
